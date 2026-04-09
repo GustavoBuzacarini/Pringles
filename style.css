@@ -1,5 +1,4 @@
-/*  Olá, meus amigos! Espero de coração que tenham gostado do evento, ele foi pensado com muito carinho pra realmente ajudar vocês a darem os próximos passos na carreira.
-Se decidirem entrar pra comunidade, será um prazer enorme tê-los com a gente! Só não deixem pra depois… as vagas serão encerradas em breve, e as próximas turmas terão um valor mais alto.  */
+
 * {
   margin: 0;
   padding: 0;
@@ -17,7 +16,7 @@ body {
 }
 
 body {
-  background-color: #c2c2c2;
+  background-color: #ececec;
   color: rgba(255, 255, 255, 0.9);
   font-family: "Poppins", sans-serif;
 }
@@ -355,7 +354,7 @@ button {
 
 .marquee-overlay {
   z-index: -1;
-  background-color: #c2c2c2;
+  background-color: #ececec;
   clip-path: polygon(66% 40%, 100% 50%, 100% 100%, 0 100%, 0 50%);
   grid-area: 1/1;
   position: relative;
@@ -498,8 +497,7 @@ button {
     align-items: end;
     margin-top: -18vw;
 
-    .divLataPringlesOriginal,
-    .divGustavoPringles {
+    .divLataPringlesOriginal{
       width:  30%;
       display: flex;
       align-items: end;
@@ -515,8 +513,7 @@ button {
       .logotipo {
         display: flex;
         gap: 1vw;
-        align-items: end;
-
+        align-items: center;
         margin-bottom: 2vw;
 
         img {
@@ -704,9 +701,7 @@ button {
     }
 
     footer{
-      
-
-      .devArt .logotipo{
+        .devArt .logotipo{
         gap: 2vw;
         margin-bottom: 8vw;
         img{
@@ -718,10 +713,6 @@ button {
         p{
           font-size: 2.2vw;
         }
-      }
-      .gustavoPringles{
-        width: 60vw;
-        margin-left: -8vw;
       }
 
       .lataPringlesOriginal{
